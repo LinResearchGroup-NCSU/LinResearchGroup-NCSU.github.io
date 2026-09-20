@@ -20,6 +20,7 @@ https://lingroup.wordpress.ncsu.edu/
 - `source/pages/research.html` stores the locally maintained Research Topics page content.
 - `source/pages/publications.html` stores the locally maintained Publications page content.
 - `source/pages/software.html` stores the locally maintained Software page content.
+- `source/pages/teaching.html` stores the locally maintained Teaching page content.
 - `source/pages/positions.html` stores the locally maintained Positions page content.
 - `source/wordpress/` stores the WordPress API export used for this migration.
 - `source/news/posts/` stores hand-authored Markdown news posts that are independent from WordPress.
@@ -151,6 +152,25 @@ node tools/build-site.mjs
 git status
 git add source/pages/positions.html positions/index.html README.md
 git commit -m "Update positions"
+git push
+```
+
+## Updating Teaching
+
+1. Edit `source/pages/teaching.html`.
+2. Add the newest semester at the top, following the existing heading, course, description, and location format.
+3. Rebuild the generated HTML from the repository root:
+
+```bash
+node tools/build-site.mjs
+```
+
+4. Commit and push both the source page and generated Teaching page:
+
+```bash
+git status
+git add source/pages/teaching.html teaching/index.html README.md
+git commit -m "Update teaching"
 git push
 ```
 
