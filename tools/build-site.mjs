@@ -150,6 +150,11 @@ const teamData = {
       exitYear: "2026",
     },
     {
+      name: "Xuanhong Yu",
+      information: "2025 Undergraduate from Boston University; Research period: Summer 2026",
+      exitYear: "2026",
+    },
+    {
       name: "Xuan (Shawn) Liu",
       information: "2021 Bioscience Undergraduate; Research period: 2025; Now M.S. in Bioengineering, Stanford University",
       exitYear: "2025",
