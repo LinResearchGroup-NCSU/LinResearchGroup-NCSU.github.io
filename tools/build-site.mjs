@@ -108,8 +108,14 @@ const teamData = {
   ],
   undergraduateStudents: [
     {
+      name: "Yudi Zheng",
+      program: "2024 Computer Science",
+      photo: "/assets/media/team/yudi-zheng.jpg",
+      linkedin: "https://www.linkedin.com/in/yudi-zheng-us/",
+    },
+    {
       name: "Charlie Krapf",
-      program: "2026 Engineering",
+      program: "2025 Engineering",
       photo: "/assets/media/team/charlie-krapf.jpeg",
       linkedin: "https://www.linkedin.com/in/charlie-krapf-2b27b03b2/",
     },
@@ -949,7 +955,7 @@ function buildTeamPage() {
     </section>
 
     ${teamSection("Graduate Students", teamData.graduateStudents)}
-    ${teamSection("Undergraduate Student", teamData.undergraduateStudents)}
+    ${teamSection("Undergraduate Students", teamData.undergraduateStudents)}
     ${teamSection("Visiting Students", teamData.visitingStudents, "No current visiting students listed.")}
     ${teamSection("High-school Students", teamData.highSchoolStudents, "No current high-school students listed.")}
 
